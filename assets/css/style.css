@@ -368,3 +368,17 @@ ul.plain li { margin-bottom: 0.25rem; }
 .placeholder .ph-venue { font-size: 1rem; font-weight: 500; line-height: 1.2; }
 .placeholder .ph-year { font-size: 0.8rem; opacity: 0.8; }
 @media (max-width: 640px) { .pub-preview.placeholder { display: none; } }
+
+/* News: collapse older items */
+.news.collapsed .news-extra { display: none; }
+.news.collapsed tr:nth-child(5) th, .news.collapsed tr:nth-child(5) td { border-bottom: 0; }
+.news-toggle {
+  margin-top: 0.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--accent);
+  cursor: pointer;
+}
+.news-toggle:hover { text-decoration: underline; text-underline-offset: 2px; }

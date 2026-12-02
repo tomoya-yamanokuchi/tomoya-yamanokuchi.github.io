@@ -66,3 +66,26 @@ document.querySelectorAll(".pub-preview:empty").forEach(function (el) {
   el.querySelector(".ph-venue").textContent = m ? m[1] : text;
   el.querySelector(".ph-year").textContent = m ? m[2] : "";
 });
+
+// ---- News: show the latest 5, with a button to reveal all ----
+(function () {
+  var LIMIT = 5;
+  var table = document.querySelector("table.news");
+  if (!table) return;
+  var rows = table.querySelectorAll("tbody tr");
+  if (rows.length <= LIMIT) return;
+  for (var i = LIMIT; i < rows.length; i++) rows[i].classList.add("news-extra");
+  table.classList.add("collapsed");
+  var btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "news-toggle";
+  btn.setAttribute("aria-expanded", "false");
+  var more = "Show all news (" + rows.length + ")";
+  btn.textContent = more;
+  btn.addEventListener("click", function () {
+    var open = table.classList.toggle("collapsed") === false;
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.textContent = open ? "Show less" : more;
+  });
+  table.parentNode.insertAdjacentElement("afterend", btn);
+})();
