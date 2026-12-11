@@ -382,3 +382,17 @@ ul.plain li { margin-bottom: 0.25rem; }
   cursor: pointer;
 }
 .news-toggle:hover { text-decoration: underline; text-underline-offset: 2px; }
+
+/* Larger text overall (closer to al-folio sites) */
+body { font-size: 1.25rem; line-height: 1.65; }
+.page-desc { font-size: 1.05rem; }
+.pub-venue { font-size: 0.85rem; }
+.pub-links a, .pub-links button { font-size: 0.85rem; padding: 0.42rem 0.68rem; }
+.pub-abstract { font-size: 1rem; }
+.pub-bibtex pre { font-size: 0.85rem; }
+.cv-what .sub { font-size: 1rem; }
+.profile { font-size: 0.95rem; }
+.site-footer { font-size: 0.9rem; }
+.placeholder .ph-venue { font-size: 1.05rem; }
+.placeholder .ph-year { font-size: 0.85rem; }
+@media (max-width: 640px) { body { font-size: 1.0625rem; } }
